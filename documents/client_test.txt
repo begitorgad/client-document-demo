@@ -1,0 +1,6 @@
+Le client souhaite automatiser l'analyse de ses documents internes.
+Il reçoit régulièrement des rapports commerciaux, mais les informations importantes sont difficiles à retrouver rapidement.
+
+Les données importantes concernent le chiffre d'affaires, les retards de traitement, les demandes clients récurrentes et les priorités opérationnelles.
+
+Le client veut obtenir un rapport clair, synthétique et adapté à chaque client final.
